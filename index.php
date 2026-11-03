@@ -157,22 +157,15 @@ function scientist_button() {
     echo "
         <p>
         Need high-throughput computing power
-        and can't afford commercial clouds?
+        but can't afford commercial clouds?
         We may be able to help,
         by giving you access to thousands of computers at no charge.
         We provide computing to independent researchers
         as well as those from academic institutions.
         <p>
-        BOINC Central currently supports
-        <ul>
-        <li> <a href=https://github.com/BOINC/boinc/wiki/BUDA-overview>Any application packaged with Docker</a>.
-        <li> <a href=https://github.com/BOINC/boinc-autodock-vina/wiki>Autodock</a>
-        from the Scripps Research Institute.
-        </ul>
-        <p>
     ";
     echo sprintf(
-        '<a href="scientist.php" %s class="btn btn-success"><font size=+1>Apply for computing</font></a>
+        '<a href="scientist.php" %s class="btn btn-success"><font size=+1>Learn more</font></a>
         ',
         button_style()
     );

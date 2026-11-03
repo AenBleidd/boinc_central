@@ -1,7 +1,9 @@
 <?php
 
 // remotely add an app version
-// 
+//  DEPRECATED
+
+die('deprecated');
 
 require_once("../inc/util.inc");
 require_once("../inc/bootstrap.inc");

@@ -72,6 +72,7 @@ function form($s, $user) {
         );
     }
     form_start("autodock.php");
+    echo form_tokens();
     form_general('* = required fields', '');
     form_input_hidden('scoring', $s);
 
@@ -175,16 +176,6 @@ function check_int($name, $min=null, $max=null) {
         error_page("$name is too big");
     }
     return $x;
-}
-
-// this is in PHP 8
-//
-function str_ends_with($haystack, $needle) {
-    $length = strlen( $needle );
-    if (!$length) {
-        return true;
-    }
-    return substr($haystack, -$length) === $needle;
 }
 
 // return list of .pdbqt files in the dir.
@@ -666,6 +657,7 @@ if (!has_submit_access($user, $app->id)) {
 
 //print_r($_GET);
 if (get_str('submit', true)) {
+    check_tokens();
     action($user);
 } else {
     $s = get_str('s', true);
